@@ -1,14 +1,11 @@
 ## Hi, I'm Bhavana
 
-I'm focused on AI/ML engineering with a fintech lens, specifically financial time
-series forecasting, how to evaluate time series foundation models (TSFMs) properly,
-and whether AI systems in finance actually earn their cost. I'm building projects
-in this space and sharing online how and why I solved each problem.
+I’m interested in a practical question: 
+when does a more complex model actually lead to a better decision?
 
-Also, going to hackathons and networking events to meet people building in AI and finance.
+I focus on problems where machine learning, statistics, and quantitative methods have to work under real constraints, particularly in risk, forecasting, financial systems, and defense technology. I care about whether a model improves on strong baselines, holds up on unseen data, and produces results that are useful in practice.
 
-In addition, exploring early-stage startups at the pre-seed or seed stage, to learn
-how they're built from the inside through growth and marketing.
+My approach is to test before assuming. I account for data leakage, future bias, uncertainty, false alarms, statistical significance, and the cost of incorrect decisions. If a simpler method performs just as well, or the evidence does not support the original hypothesis, that matters too.
 
 ## Currently learning
 TSFM internals, quantitative finance, probabilistic forecasting and calibration,
@@ -19,6 +16,5 @@ Regular use: Python, R, SQL, pandas, numpy, scikit-learn, git
 Also: FastAPI, Docker, pytest, GitHub Actions, Anthropic API, Hugging Face
 
 ## Open to
-Internships in AI/ML engineering, data science, and data engineering in fintech,
-collaborating on forecasting and fintech projects, and early-stage startups that
-need help with growth and marketing.
+I’m currently seeking ML, quantitative, risk, and data roles where I can apply rigorous analysis to real decisions, particularly across finance, fintech, and defense technology.
+
